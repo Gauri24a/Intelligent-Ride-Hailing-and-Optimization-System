@@ -39,10 +39,6 @@ It demonstrates the practical implementation of:
 
 ## 🏗 System Architecture
 
-Perfect 👌 I’ll format your README properly using correct GitHub Markdown syntax so headings, bold text, code blocks, and structure look clean and professional.
-
-You can directly copy-paste this into your README.md.
-
 # 🚖 Intelligent Ride Hailing & Optimization System
 
 A web-based **Intelligent Ride Hailing & Optimization System** that simulates real-time drivers, performs intelligent ride allocation, and calculates optimized routes using graph algorithms.
